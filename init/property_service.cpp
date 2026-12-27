@@ -1004,9 +1004,7 @@ void PropertyLoadBootDefaults() {
     }
 
     // Workaround SafetyNet
-    if (!IsRecoveryMode()) {
-        workaround_snet_properties();
-    }
+    workaround_snet_properties();
 }
 
 bool LoadPropertyInfoFromFile(const std::string& filename,
